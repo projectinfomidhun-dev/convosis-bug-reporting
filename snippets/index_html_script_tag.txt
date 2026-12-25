@@ -1,0 +1,7 @@
+<!-- ======================================================================== -->
+<!-- SCRIPT TAG                                                              -->
+<!-- Add this line in books/templates/index.html                             -->
+<!-- Place it AFTER the core.js / app.js script tags, before </body>         -->
+<!-- ======================================================================== -->
+
+<script src="{% static 'books/js/bugReporter.js' %}?v=2.1.0"></script>

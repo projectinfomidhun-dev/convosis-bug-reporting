@@ -1,0 +1,17 @@
+# ============================================================================
+# API IMPORT ADDITION
+# In books/api.py, find the large model import block near the top:
+#   from .models import Organization, Invoice, ...
+# Add BugReport to that import list.
+# ============================================================================
+
+# Example — find the existing import line and add BugReport:
+#
+# BEFORE:
+#   GSTComplianceProviderConfiguration, GSTAggregateTurnoverHistory,
+#   gstin_check_digit_is_valid,
+#
+# AFTER:
+#   GSTComplianceProviderConfiguration, GSTAggregateTurnoverHistory,
+#   BugReport,
+#   gstin_check_digit_is_valid,

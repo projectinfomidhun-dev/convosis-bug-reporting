@@ -1,0 +1,9 @@
+# ============================================================================
+# SETTINGS CHANGE
+# Add or update this line in config/settings.py
+#
+# Without this, POST requests containing base64 screenshots + attachments
+# will be rejected with HTTP 413 (Django default is 2.5 MB).
+# ============================================================================
+
+DATA_UPLOAD_MAX_MEMORY_SIZE = 50 * 1024 * 1024  # 50 MB (bug report screenshots + attachments)

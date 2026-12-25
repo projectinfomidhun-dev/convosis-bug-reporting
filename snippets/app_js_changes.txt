@@ -1,0 +1,25 @@
+// ============================================================================
+// NAVIGATION AND ROUTE CHANGES
+// Two changes required in books/static/books/js/app.js
+// ============================================================================
+
+
+// CHANGE 1: NAV ARRAY (around line 30)
+// Find the Home entry in the NAV array and add 'Bug Reports' to its children.
+//
+// BEFORE:
+//   ['Home', 'home', ['Dashboard', 'Getting Started', 'Recent Updates']],
+//
+// AFTER:
+//   ['Home', 'home', ['Dashboard', 'Getting Started', 'Recent Updates', 'Bug Reports']],
+
+
+// CHANGE 2: ROUTES OBJECT (around line 65)
+// Add this route entry alongside the other home/ routes:
+//
+// BEFORE:
+//   'home/recent-updates': recentUpdates,
+//
+// AFTER:
+//   'home/recent-updates': recentUpdates,
+//   'home/bug-reports': r => listPage(r, LISTS['bug-reports']),
